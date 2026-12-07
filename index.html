@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airline App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">Home</a>        
+        <a href="aboutus.html">About us</a>        
+    </div>
+    <div class="form-container">
+        <h1>Airticket Booking</h1>
+        <form onsubmit="event.preventDefault(); ticket()">
+            <div class="form-control name">
+                <label for="name">Name</label>
+                <input type="text" placeholder="Enter Nmae" id="name">
+            </div>
+            <div class="form-control age">
+                <label for="age">Age</label>
+                <input type="number" placeholder="Enter Age" min="8" max="100" id="age">
+            </div>
+            <div class="form-control cabin-class">
+                <label for="class">Cabin class</label>
+                <select id="class">
+                    <option value="economy">Economy</option>
+                    <option value="premium_economy">Premium Economy</option>
+                    <option value="business">Business</option>
+                    <option value="first">First</option>
+                </select>
+            </div>
+            <div class="form-control gender">
+                <label for="gender">Gender</label>
+                <select id="gender">
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-control other-choice">
+                <input type="checkbox" name="otherchoice" value="seat">Window Seat (₹ 500)
+                <input type="checkbox" name="otherchoice" value="food">Food (₹ 200)
+                <input type="checkbox" name="otherchoice" value="insurance">Insurance (₹ 118)
+            </div>
+            <div class="form-control submit-button">
+                <button type="submit">Confirm Ticket</button>
+            </div>
+            <p id="result"></p>
+        </form>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
